@@ -115,7 +115,7 @@ Western Conference · Pacific Division
 31 PTS · 6 REB · 8 AST · 39 MIN vs San Antonio Spurs (Nov 27, 2026)
 ```
 
-_Last updated: 2026-11-29T00:18:14.718Z_
+_Last updated: 2026-11-29T08:27:06.230Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
