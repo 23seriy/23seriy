@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs PIT (Nov 28, 2026)
 ```
 
-_Last updated: 2026-11-29T08:27:10.341Z_
+_Last updated: 2026-11-29T17:31:18.171Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
