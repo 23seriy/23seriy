@@ -131,19 +131,19 @@ _Last updated: 2026-11-29T08:27:06.230Z_
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 8
+🏅 Standing (2026-27): Atlantic · 7
 
-📅 Next: @ PIT (Nov 29)
+📅 Next: vs PHI (Dec 1)
 
-📊 2025-2026 Record: 10W - 17L (37.0%)<br>&nbsp;&nbsp;&nbsp;█████████▎░░░░░░░░░░░░░░░
+📊 2025-2026 Record: 10W - 18L (35.7%)<br>&nbsp;&nbsp;&nbsp;████████▉░░░░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L   2-3   @ PIT (Nov 28, 2026)
 ✅ W   3-1   @ BOS (Nov 27, 2026)
 ✅ W   4-2   @ NYI (Nov 23, 2026)
 ❌ L   3-4   vs CBJ (Nov 21, 2026)
 ❌ L   3-4   vs LAK (Nov 19, 2026)
-❌ L   3-6   @ CHI (Nov 17, 2026)
 ```
 
 <img src="https://assets.nhle.com/mugs/nhl/latest/8477939.png" alt="William Nylander headshot" height="72" align="right" />
@@ -153,10 +153,10 @@ Eastern Conference · Atlantic Division
 
 **📅 Last Game:**
 ```
-0 G · 0 A · 0 P vs BOS (Nov 27, 2026)
+0 G · 0 A · 0 P vs PIT (Nov 28, 2026)
 ```
 
-_Last updated: 2026-11-29T00:18:18.568Z_
+_Last updated: 2026-11-29T08:27:10.341Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
