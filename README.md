@@ -115,7 +115,7 @@ Western Conference · Pacific Division
 38 PTS · 7 REB · 6 AST · 36 MIN vs Memphis Grizzlies (Nov 29, 2026)
 ```
 
-_Last updated: 2026-11-29T23:50:46.734Z_
+_Last updated: 2026-11-30T07:17:50.288Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
