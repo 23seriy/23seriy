@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs PHI (Nov 30, 2026)
 ```
 
-_Last updated: 2026-12-01T09:51:43.636Z_
+_Last updated: 2026-12-02T07:42:53.128Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
