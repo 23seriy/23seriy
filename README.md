@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs FLA (Dec 3, 2026)
 ```
 
-_Last updated: 2026-12-04T07:07:17.478Z_
+_Last updated: 2026-12-04T16:44:27.029Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
