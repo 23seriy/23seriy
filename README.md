@@ -115,7 +115,7 @@ Western Conference · Pacific Division
 45 PTS · 12 REB · 11 AST · 38 MIN vs New Orleans Pelicans (Dec 2, 2026)
 ```
 
-_Last updated: 2026-12-05T06:55:02.993Z_
+_Last updated: 2026-12-05T16:13:05.274Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
