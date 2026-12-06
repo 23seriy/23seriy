@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs CAR (Dec 5, 2026)
 ```
 
-_Last updated: 2026-12-06T03:50:49.880Z_
+_Last updated: 2026-12-06T13:03:14.334Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
