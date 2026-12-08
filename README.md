@@ -115,7 +115,7 @@ Western Conference · Pacific Division
 27 PTS · 10 REB · 8 AST · 37 MIN vs Oklahoma City Thunder (Dec 6, 2026)
 ```
 
-_Last updated: 2026-12-07T14:53:54.180Z_
+_Last updated: 2026-12-08T04:07:05.453Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
