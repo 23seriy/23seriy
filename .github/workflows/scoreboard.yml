@@ -17,9 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Each step's marker must match a marker pair in README.md.
-      # Pinned to the commit that fixes next-game dates; move back to @v1 once a
-      # release re-points the v1 tag.
-      - uses: 23seriy/readme-scoreboard@0bfda1c9bd3bb01121490169354b6c7bcd3d85e5
+      - uses: 23seriy/readme-scoreboard@v1
         with:
           gh_token: ${{ secrets.GH_TOKEN }}
           target_repo: 23seriy/23seriy
@@ -28,9 +26,7 @@ jobs:
           player: "Luka Doncic"
           marker: readme-scoreboard-nba
 
-      # Pinned to the commit that fixes next-game dates; move back to @v1 once a
-      # release re-points the v1 tag.
-      - uses: 23seriy/readme-scoreboard@0bfda1c9bd3bb01121490169354b6c7bcd3d85e5
+      - uses: 23seriy/readme-scoreboard@v1
         with:
           gh_token: ${{ secrets.GH_TOKEN }}
           target_repo: 23seriy/23seriy
@@ -39,9 +35,7 @@ jobs:
           player: "William Nylander"
           marker: readme-scoreboard-nhl
 
-      # Pinned to the commit that fixes next-game dates; move back to @v1 once a
-      # release re-points the v1 tag.
-      - uses: 23seriy/readme-scoreboard@0bfda1c9bd3bb01121490169354b6c7bcd3d85e5
+      - uses: 23seriy/readme-scoreboard@v1
         with:
           gh_token: ${{ secrets.GH_TOKEN }}
           target_repo: 23seriy/23seriy
