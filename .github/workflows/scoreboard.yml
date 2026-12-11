@@ -1,7 +1,11 @@
 name: Update Scoreboard
 on:
   schedule:
-    - cron: "0 * * * *"
+    # GitHub delays scheduled runs under load and silently drops some, which
+    # left multi-hour gaps between updates (13+ hours on 2026-12-10/11). Three
+    # offsets per hour give every hour three chances to be delivered; the extra
+    # runs are cheap because the action only commits when the content changed.
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
