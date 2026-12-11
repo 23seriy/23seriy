@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs DAL (Dec 9, 2026)
 ```
 
-_Last updated: 2026-12-10T23:52:36.061Z_
+_Last updated: 2026-12-11T13:32:31.363Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
