@@ -92,7 +92,7 @@ Western Conference · Pacific Division
 
 🏅 Standing: Western · 3
 
-📅 Next: vs NO (Dec 15)
+📅 Next: vs NO (Dec 14)
 
 📊 2026-2027 Record: 18W - 6L (75.0%)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
 
@@ -115,7 +115,7 @@ Western Conference · Pacific Division
 27 PTS · 10 REB · 8 AST · 37 MIN vs Oklahoma City Thunder (Dec 6, 2026)
 ```
 
-_Last updated: 2026-12-11T13:32:27.956Z_
+_Last updated: 2026-12-11T14:13:38.412Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
