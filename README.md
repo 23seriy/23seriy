@@ -133,7 +133,7 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing (2026-27): Atlantic · 7
 
-📅 Next: vs VGK (Dec 13)
+📅 Next: vs VGK (Dec 12)
 
 📊 2025-2026 Record: 11W - 21L (34.4%)<br>&nbsp;&nbsp;&nbsp;████████▌░░░░░░░░░░░░░░░░
 
@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs DAL (Dec 9, 2026)
 ```
 
-_Last updated: 2026-12-11T13:32:31.363Z_
+_Last updated: 2026-12-11T14:13:41.600Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
