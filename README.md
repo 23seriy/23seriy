@@ -189,7 +189,7 @@ _Last updated: 2026-12-11T13:32:35.253Z_
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img height="180" src="https://streak-stats.demolab.com?user=23seriy&theme=transparent&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=00ADB5&fire=00ADB5&currStreakLabel=00ADB5" alt="GitHub Streak" />
+    <img height="180" src="https://streak-stats.demolab.com?user=23seriy&theme=transparent&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=00ADB5&fire=00ADB5&currStreakLabel=00ADB5&v=2026-12-14" alt="GitHub Streak" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
