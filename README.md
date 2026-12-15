@@ -90,19 +90,19 @@ Metrics, alerting, distributed tracing, log aggregation, Hubble flow visualizati
 Western Conference · Pacific Division
 🟢 Season in progress
 
-🏅 Standing: Western · 3
+🏅 Standing: Western · 2
 
-📅 Next: vs NO (Dec 14)
+📅 Next: @ MIN (Dec 16)
 
-📊 2026-2027 Record: 18W - 6L (75.0%)<br>&nbsp;&nbsp;&nbsp;██████████████████▊░░░░░░
+📊 2026-2027 Record: 19W - 6L (76.0%)<br>&nbsp;&nbsp;&nbsp;███████████████████░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W 111-103 vs NO  (Dec 14, 2026)
 ❌ L 119-120 vs UTAH (Dec 10, 2026)
 ✅ W 117-113 @ OKC (Dec 6, 2026)
 ✅ W 129-123 @ NO  (Dec 2, 2026)
 ❌ L 105-110 @ HOU (Nov 30, 2026)
-✅ W 103-95  @ MEM (Nov 29, 2026)
 ```
 
 <img src="https://a.espncdn.com/i/headshots/nba/players/full/3945274.png" alt="Luka Doncic headshot" height="72" align="right" />
@@ -115,7 +115,7 @@ Western Conference · Pacific Division
 27 PTS · 10 REB · 8 AST · 37 MIN vs Oklahoma City Thunder (Dec 6, 2026)
 ```
 
-_Last updated: 2026-12-11T14:13:38.412Z_
+_Last updated: 2026-12-15T12:49:59.060Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
