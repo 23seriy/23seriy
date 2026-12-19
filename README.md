@@ -108,14 +108,14 @@ Western Conference · Pacific Division
 <img src="https://a.espncdn.com/i/headshots/nba/players/full/3945274.png" alt="Luka Doncic headshot" height="72" align="right" />
 
 **👑 Player Spotlight: Luka Doncic**
-36.1 PPG · 6.6 RPG · 7.7 APG
+36.4 PPG · 6.7 RPG · 7.8 APG
 
 **📅 Last Game:**
 ```
 42 PTS · 7 REB · 11 AST · 37 MIN vs Minnesota Timberwolves (Dec 18, 2026)
 ```
 
-_Last updated: 2026-12-19T05:28:43.012Z_
+_Last updated: 2026-12-19T15:44:48.839Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
