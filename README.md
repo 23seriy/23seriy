@@ -131,7 +131,7 @@ _Last updated: 2026-12-20T06:37:30.245Z_
 Eastern Conference · Atlantic Division
 🟢 Season in progress
 
-🏅 Standing (2026-27): Atlantic · 7
+🏅 Standing (2026-27): Atlantic · 8
 
 📅 Next: vs WSH (Dec 21)
 
@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs TBL (Dec 19, 2026)
 ```
 
-_Last updated: 2026-12-20T06:37:33.319Z_
+_Last updated: 2026-12-21T04:54:23.625Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
