@@ -149,14 +149,14 @@ Eastern Conference · Atlantic Division
 <img src="https://assets.nhle.com/mugs/nhl/latest/8477939.png" alt="William Nylander headshot" height="72" align="right" />
 
 **🍁 Player Spotlight: William Nylander**
-12 G · 16 A · 28 PTS
+12 G · 17 A · 29 PTS
 
 **📅 Last Game:**
 ```
-0 G · 0 A · 0 P vs WSH (Dec 21, 2026)
+0 G · 1 A · 1 P vs DET (Dec 22, 2026)
 ```
 
-_Last updated: 2026-12-23T02:36:54.461Z_
+_Last updated: 2026-12-23T09:06:18.588Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
