@@ -92,17 +92,17 @@ Western Conference · Pacific Division
 
 🏅 Standing: Western · 2
 
-📅 Next: vs DEN (Dec 23)
+📅 Next: vs PHI (Dec 25)
 
-📊 2026-2027 Record: 23W - 6L (79.3%)<br>&nbsp;&nbsp;&nbsp;███████████████████▊░░░░░
+📊 2026-2027 Record: 23W - 7L (76.7%)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
 
 **📅 Recent Games:**
 ```
+❌ L 110-132 vs DEN (Dec 23, 2026)
 ✅ W 109-108 vs IND (Dec 21, 2026)
 ✅ W 114-106 @ DEN (Dec 19, 2026)
 ✅ W 131-116 @ MIN (Dec 18, 2026)
 ✅ W 121-118 @ MIN (Dec 16, 2026)
-✅ W 111-103 vs NO  (Dec 14, 2026)
 ```
 
 <img src="https://a.espncdn.com/i/headshots/nba/players/full/3945274.png" alt="Luka Doncic headshot" height="72" align="right" />
@@ -112,10 +112,10 @@ Western Conference · Pacific Division
 
 **📅 Last Game:**
 ```
-39 PTS · 6 REB · 7 AST · 36 MIN vs Indiana Pacers (Dec 21, 2026)
+24 PTS · 2 REB · 8 AST · 24 MIN vs Denver Nuggets (Dec 23, 2026)
 ```
 
-_Last updated: 2026-12-22T17:15:17.937Z_
+_Last updated: 2026-12-24T08:33:37.473Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
