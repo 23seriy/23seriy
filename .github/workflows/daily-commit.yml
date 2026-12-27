@@ -1,0 +1,45 @@
+name: Daily Commit
+
+on:
+  schedule:
+    # 22:30 and 23:30 EST (UTC-5). The contribution calendar buckets this
+    # account's days in EST, so a run late in the EST day only backfills when
+    # the day really has no commit yet; the second offset covers a dropped run.
+    - cron: "30 3 * * *"
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-commit
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GH_TOKEN }}
+          fetch-depth: 0
+
+      - name: Backfill an empty commit when today has none
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+        run: |
+          set -euo pipefail
+          git config user.name "Sergei Olshanetski"
+          git config user.email "23seriy@gmail.com"
+
+          # Contribution days for this account are EST (UTC-5) anchored.
+          today="$(TZ=America/New_York date +%F)"
+          commits="$(gh api "repos/${GITHUB_REPOSITORY}/commits?author=23seriy&since=${today}T00:00:00-05:00&until=${today}T23:59:59-05:00&per_page=1" --jq 'length')"
+          if [ "$commits" -gt 0 ]; then
+            echo "Already committed today ($today); nothing to do."
+            exit 0
+          fi
+
+          git commit --allow-empty -m "chore: daily update ${today}"
+          git push origin main
