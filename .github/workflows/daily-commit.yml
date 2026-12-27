@@ -42,4 +42,14 @@ jobs:
           fi
 
           git commit --allow-empty -m "chore: daily update ${today}"
-          git push origin main
+
+          # The scoreboard workflow can push at the same moment; retry on a
+          # non-fast-forward rejection instead of failing the run.
+          for attempt in 1 2 3; do
+            if git push origin main; then
+              exit 0
+            fi
+            echo "push attempt ${attempt} rejected; rebasing on origin/main"
+            git pull --rebase --autostash origin main
+          done
+          exit 1
