@@ -133,30 +133,30 @@ Eastern Conference · Atlantic Division
 
 🏅 Standing (2026-27): Atlantic · 8
 
-📅 Next: @ ANA (Dec 29)
+📅 Next: @ LAK (Dec 30)
 
-📊 2025-2026 Record: 12W - 28L (30.0%)<br>&nbsp;&nbsp;&nbsp;███████▌░░░░░░░░░░░░░░░░░
+📊 2025-2026 Record: 13W - 28L (31.7%)<br>&nbsp;&nbsp;&nbsp;███████▉░░░░░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
+✅ W   5-2   @ ANA (Dec 29, 2026)
 ❌ L   2-3   @ MTL (Dec 26, 2026)
 ❌ L   3-6   @ DET (Dec 22, 2026)
 ❌ L   0-3   vs WSH (Dec 21, 2026)
 ❌ L   1-5   vs TBL (Dec 19, 2026)
-❌ L   1-2   @ NJD (Dec 17, 2026)
 ```
 
 <img src="https://assets.nhle.com/mugs/nhl/latest/8477939.png" alt="William Nylander headshot" height="72" align="right" />
 
 **🍁 Player Spotlight: William Nylander**
-12 G · 18 A · 30 PTS
+12 G · 21 A · 33 PTS
 
 **📅 Last Game:**
 ```
-0 G · 1 A · 1 P vs MTL (Dec 26, 2026)
+0 G · 3 A · 3 P vs ANA (Dec 29, 2026)
 ```
 
-_Last updated: 2026-12-27T08:31:24.966Z_
+_Last updated: 2026-12-30T08:39:11.807Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
