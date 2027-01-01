@@ -135,7 +135,7 @@ Eastern Conference · Atlantic Division
 
 📅 Next: @ SJS (Jan 2, 2027)
 
-📊 2025-2026 Record: 13W - 29L (31.0%)<br>&nbsp;&nbsp;&nbsp;███████▊░░░░░░░░░░░░░░░░░
+📊 2026-2027 Record: 13W - 29L (31.0%)<br>&nbsp;&nbsp;&nbsp;███████▊░░░░░░░░░░░░░░░░░
 
 **📅 Recent Games:**
 ```
@@ -156,7 +156,7 @@ Eastern Conference · Atlantic Division
 0 G · 0 A · 0 P vs LAK (Dec 30, 2026)
 ```
 
-_Last updated: 2026-12-31T10:31:33.882Z_
+_Last updated: 2027-01-01T04:03:20.524Z_
 <!-- readme-scoreboard-nhl end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
