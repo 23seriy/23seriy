@@ -92,7 +92,7 @@ Western Conference · Pacific Division
 
 🏅 Standing: Western · 2
 
-📅 Next: @ CHI (Jan 2, 2027)
+📅 Next: @ CHI (Jan 2)
 
 📊 2026-2027 Record: 26W - 8L (76.5%)<br>&nbsp;&nbsp;&nbsp;███████████████████▏░░░░░
 
@@ -108,14 +108,14 @@ Western Conference · Pacific Division
 <img src="https://a.espncdn.com/i/headshots/nba/players/full/3945274.png" alt="Luka Doncic headshot" height="72" align="right" />
 
 **👑 Player Spotlight: Luka Doncic**
-36.2 PPG · 6.3 RPG · 7.9 APG
+36.1 PPG · 6.4 RPG · 8.0 APG
 
 **📅 Last Game:**
 ```
 36 PTS · 8 REB · 11 AST · 37 MIN vs New Orleans Pelicans (Dec 31, 2026)
 ```
 
-_Last updated: 2027-01-01T04:03:17.098Z_
+_Last updated: 2027-01-01T12:31:32.424Z_
 <!-- readme-scoreboard-nba end -->
 
 <sub>Powered by <a href="https://github.com/23seriy/readme-scoreboard">readme-scoreboard</a></sub>
